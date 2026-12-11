@@ -1,0 +1,11 @@
+simpy
+numpy
+pandas
+scipy
+pyyaml
+statsmodels
+streamlit
+plotly
+qrcode
+pillow
+pytest
